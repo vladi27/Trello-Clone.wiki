@@ -22,8 +22,8 @@
 * `/boards/edit`
     * `Edit Board`
 * `/boards/:boardId`
-    * `Board Show
+    * `Board Show`
 * `/boards/:listID/:new`
-    * `List Form
+    * `List Form`
 * `/boards/:listID/cards/:new`
-    * `Card Form
+    * `Card Form`
