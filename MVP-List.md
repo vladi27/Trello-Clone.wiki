@@ -20,7 +20,8 @@ Trello-Clone is a collaboration tool that organizes your projects into boards. I
 * Logged in users can add lists to their boards
 * Logged in users can give their list a name
 * Logged in users can add new cards to their lists 
-* Logged in users can give update their cards
+* Logged in users can update their cards
+* Logged in users can move their cards from list to another
 
 ###  4. Sharing Boards (07/10/2019, 2 days)
 * Logged in users can share their boards with other users
