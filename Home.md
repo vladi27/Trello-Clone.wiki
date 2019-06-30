@@ -2,8 +2,8 @@ Welcome to the Trello-Clone wiki!
 
 ## Trello Design Documents
 
-* MVP List
-* Schema
+* [MVP List](https://github.com/vladi27/Trello-Clone/wiki/MVP-List)
+* [Schema](https://github.com/vladi27/Trello-Clone/wiki/Schema)
 * Sample State
 * Front-end Routes and Components
 * Backend routes
