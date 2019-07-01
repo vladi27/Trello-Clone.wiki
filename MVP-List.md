@@ -15,21 +15,17 @@ Trello-Clone is a collaboration tool that organizes your projects into boards. I
 * Logged in users can update their Boards
 * Logged in users can close and delete Boards
 * Logged in users can update the Board background
-
-###  3. Lists and Cards (07/08/2019, 2 days)
+###  4. Lists and Cards (07/08/2019, 2 days)
 * Logged in users can add lists to their boards
 * Logged in users can give their list a name
 * Logged in users can add new cards to their lists 
 * Logged in users can update their cards
 * Logged in users can move their cards from list to another
-
-###  4. Sharing Boards (07/10/2019, 2 days)
+###  5. Sharing Boards (07/10/2019, 2 days)
 * Logged in users can share their boards with other users
-
-###  5. Comments and Due Dates  (07/12/2019, 2 days)
+###  6. Comments and Due Dates  (07/12/2019, 2 days)
 * Logged in users can add comments to their cards
 * Logged in users can add due dates to their card
-
-### 6. Production Readme (07/13/2019)
+### 7. Production Readme (07/13/2019)
 
 
