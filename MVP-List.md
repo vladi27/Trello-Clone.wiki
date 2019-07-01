@@ -26,6 +26,6 @@ Trello-Clone is a collaboration tool that organizes your projects into boards. I
 ###  6. Comments and Due Dates  (07/12/2019, 2 days)
 * Logged in users can add comments to their cards
 * Logged in users can add due dates to their card
-### 7. Production Readme (07/13/2019)
+###  7. Production Readme (07/13/2019)
 
 
