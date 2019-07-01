@@ -6,6 +6,6 @@ Welcome to the Trello-Clone wiki!
 * [Schema](https://github.com/vladi27/Trello-Clone/wiki/Schema)
 * [Sample State](https://github.com/vladi27/Trello-Clone/wiki/Sample-State)
 * [Front-end Routes and Components](https://github.com/vladi27/Trello-Clone/wiki/Frontend-Routes)
-* Backend routes
+* [Backend Routes](https://github.com/vladi27/Trello-Clone/wiki/Backend-Routes)
 
 
